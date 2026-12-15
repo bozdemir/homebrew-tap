@@ -13,12 +13,12 @@ brew install <formula-name>
 
 ### claude-usage-widget
 
-Desktop widget and CLI that shows real-time Claude Code usage limits, cost, and analytics. Menu bar icon + floating OSD overlay. [Source →](https://github.com/bozdemir/claude-usage-widget)
+Desktop widget and CLI that shows real-time Claude Code usage limits, cost, and analytics in an always-on-top overlay. [Source →](https://github.com/bozdemir/claude-usage-widget)
 
 ```bash
 brew install bozdemir/tap/claude-usage-widget
 
-claude-usage                                # launches menu bar + OSD
+claude-usage                                # launches the OSD overlay
 claude-usage --version                      # print version
 claude-usage --json                         # dump full UsageStats as JSON
 claude-usage --field session_utilization    # print a single field
